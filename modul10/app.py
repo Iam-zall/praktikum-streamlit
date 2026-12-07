@@ -98,6 +98,14 @@ if kata:
 st.title("Dasbor Penjualan")
 st.caption(f"Praktikum 10 - versi aplikasi {VERSI}")
 
+# 6. Deteksi lingkungan
+lingkungan = rahasia("LINGKUNGAN")
+
+if lingkungan == "server":
+    st.info("MODE SERVER")
+else:
+    st.info("MODE LOKAL")
+
 if hasil.empty:
     st.warning("Tidak ada data yang cocok dengan filter.")
     st.stop()
