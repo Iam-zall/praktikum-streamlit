@@ -4,6 +4,10 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+import importlib.util
+
+print("Openpyxl tersedia:",
+      importlib.util.find_spec("openpyxl") is not None)
 
 st.set_page_config(page_title="Dasbor Penjualan (Deploy)", layout="wide")
 
